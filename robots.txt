@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mse-huch.ch/sitemap.xml
